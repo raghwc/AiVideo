@@ -10,7 +10,7 @@
   "topic": {
     "title": "Gold Silver Price Today India",
     "description": "Latest Gold 24K ₹128,410, 22K ₹117,710, 18K ₹96,310, Silver ₹170,100, Copper ₹900.00, Crude $82.24",
-    "published_at": "2026-11-28",
+    "published_at": "2026-12-01",
     "url": "https://www.goodreturns.in/gold-rate/",
     "channel": "GoodReturns / IBJA / MCX"
   },
@@ -71,6 +71,7 @@
         "text_position": "center",
         "text_size": 56,
         "text_color": "#ffd700",
+        "text_shadow_color": "#000000",
         "fade_in": 0.5,
         "fade_out": 0.5,
         "ken_burns": {
@@ -83,8 +84,7 @@
         "text_wrap_width": 28,
         "text_shadow": true,
         "text_bg_opacity": 0.6
-      },
-      "image": "assets/backgrounds/indian-gold-price-today/scene-01-1.png"
+      }
     },
     {
       "color": "#1a1a2e",
@@ -92,24 +92,22 @@
       "voice_text": "Gold 24 Karat at one lakh twenty eight thousand four hundred ten rupees per ten grams.",
       "transform": {
         "text_position": "center",
-        "text_size": 64,
+        "text_size": 56,
         "text_color": "#ffd700",
-        "fade_in": 0.4,
-        "fade_out": 0.4,
-        "blur_background": true,
+        "text_shadow_color": "#000000",
+        "fade_in": 0.5,
+        "fade_out": 0.5,
         "ken_burns": {
           "enabled": true,
           "zoom_start": 1.0,
-          "zoom_end": 1.12,
-          "pan_x": 0.5,
-          "pan_y": 0.5
+          "zoom_end": 1.08
         },
+        "blur_background": true,
         "fit": "cover",
         "text_wrap_width": 28,
         "text_shadow": true,
-        "text_bg_opacity": 0.5
-      },
-      "image": "assets/backgrounds/indian-gold-price-today/scene-02-1.webp"
+        "text_bg_opacity": 0.6
+      }
     },
     {
       "color": "#0d1117",
@@ -117,24 +115,22 @@
       "voice_text": "Gold 22 Karat at one lakh seventeen thousand seven hundred ten rupees.",
       "transform": {
         "text_position": "center",
-        "text_size": 64,
-        "text_color": "#e8c547",
-        "fade_in": 0.4,
-        "fade_out": 0.4,
-        "blur_background": true,
+        "text_size": 56,
+        "text_color": "#ffd700",
+        "text_shadow_color": "#000000",
+        "fade_in": 0.5,
+        "fade_out": 0.5,
         "ken_burns": {
           "enabled": true,
           "zoom_start": 1.0,
-          "zoom_end": 1.12,
-          "pan_x": 0.5,
-          "pan_y": 0.5
+          "zoom_end": 1.08
         },
+        "blur_background": true,
         "fit": "cover",
         "text_wrap_width": 28,
         "text_shadow": true,
-        "text_bg_opacity": 0.5
-      },
-      "image": "assets/backgrounds/indian-gold-price-today/scene-03-1.jpg"
+        "text_bg_opacity": 0.6
+      }
     },
     {
       "color": "#1a1a2e",
@@ -142,10 +138,11 @@
       "voice_text": "Gold 18 Karat at ninety six thousand three hundred ten rupees.",
       "transform": {
         "text_position": "center",
-        "text_size": 64,
-        "text_color": "#daa520",
-        "fade_in": 0.4,
-        "fade_out": 0.4,
+        "text_size": 56,
+        "text_color": "#ffd700",
+        "text_shadow_color": "#000000",
+        "fade_in": 0.5,
+        "fade_out": 0.5,
         "blur_background": true,
         "ken_burns": {
           "enabled": true,
@@ -158,8 +155,7 @@
         "text_wrap_width": 28,
         "text_shadow": true,
         "text_bg_opacity": 0.5
-      },
-      "image": "assets/backgrounds/indian-gold-price-today/scene-04-1.webp"
+      }
     },
     {
       "color": "#0d1117",
@@ -167,10 +163,11 @@
       "voice_text": "Silver at one lakh seventy thousand one hundred rupees per kilogram.",
       "transform": {
         "text_position": "center",
-        "text_size": 64,
+        "text_size": 56,
         "text_color": "#c0c0c0",
-        "fade_in": 0.4,
-        "fade_out": 0.4,
+        "text_shadow_color": "#000000",
+        "fade_in": 0.5,
+        "fade_out": 0.5,
         "blur_background": true,
         "ken_burns": {
           "enabled": true,
@@ -183,8 +180,7 @@
         "text_wrap_width": 28,
         "text_shadow": true,
         "text_bg_opacity": 0.5
-      },
-      "image": "assets/backgrounds/indian-gold-price-today/scene-05-1.webp"
+      }
     },
     {
       "color": "#1a1a2e",
@@ -194,6 +190,7 @@
         "text_position": "center",
         "text_size": 70,
         "text_color": "#ef7a0c",
+        "text_shadow_color": "#000000",
         "fade_in": 0.5,
         "fade_out": 0.5,
         "blur_background": true,
@@ -208,8 +205,7 @@
         "text_wrap_width": 28,
         "text_shadow": true,
         "text_bg_opacity": 0.3
-      },
-      "image": "assets/backgrounds/indian-gold-price-today/scene-06-1.jpg"
+      }
     },
     {
       "color": "#0d1117",
@@ -219,8 +215,9 @@
         "text_position": "center",
         "text_size": 60,
         "text_color": "#1e90ff",
-        "fade_in": 0.4,
-        "fade_out": 0.4,
+        "text_shadow_color": "#000000",
+        "fade_in": 0.5,
+        "fade_out": 0.5,
         "blur_background": true,
         "ken_burns": {
           "enabled": true,
@@ -233,8 +230,7 @@
         "text_wrap_width": 28,
         "text_shadow": true,
         "text_bg_opacity": 0.5
-      },
-      "image": "assets/backgrounds/indian-gold-price-today/scene-07-1.jpg"
+      }
     },
     {
       "color": "#1a1a2e",
@@ -244,6 +240,7 @@
         "text_position": "center",
         "text_size": 60,
         "text_color": "#00ff88",
+        "text_shadow_color": "#000000",
         "fade_in": 0.5,
         "fade_out": 0.5,
         "blur_background": true,
@@ -258,8 +255,7 @@
         "text_wrap_width": 32,
         "text_shadow": true,
         "text_bg_opacity": 0.6
-      },
-      "image": "assets/backgrounds/indian-gold-price-today/scene-08-1.webp"
+      }
     }
   ],
   "sync_mode": "per_scene",

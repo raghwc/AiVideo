@@ -13,18 +13,25 @@ Automated system to fetch live Indian gold/silver/commodity prices and generate 
 
 ## Quick Start
 
+Create an isolated environment once, then use its Python for both the generator and its renderer:
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install edge-tts requests "Pillow>=10.1"
+```
+
 ```bash
 # Generate plan only (fast, no rendering)
-python3 scripts/generate_gold_price_video.py --skip-fetch --plan-only
+.venv/bin/python scripts/generate_gold_price_video.py --skip-fetch --plan-only
 
 # Full pipeline: fetch live prices + render video
-python3 scripts/generate_gold_price_video.py --render
+.venv/bin/python scripts/generate_gold_price_video.py --render
 
 # Use defaults (no live fetch)
-python3 scripts/generate_gold_price_video.py --skip-fetch --render
+.venv/bin/python scripts/generate_gold_price_video.py --skip-fetch --render
 
 # Render existing plan directly
-python3 scripts/render_video.py plans/indian-gold-price-live.json
+.venv/bin/python scripts/render_video.py plans/indian-gold-price-live.json
 ```
 
 ## Output
@@ -148,9 +155,9 @@ Images auto-detected by scene number. Falls back to solid color backgrounds if m
 ## Requirements
 
 - Python 3.10+
-- FFmpeg (with libx264, libfreetype)
-- edge-tts: `pip install edge-tts`
-- requests: `pip install requests`
+- FFmpeg (with libx264; `drawtext` is optional when Pillow is installed, but if present FFmpeg must include libfreetype)
+- Pillow 10.1+ (caption fallback for FFmpeg builds without `drawtext`)
+- edge-tts and requests: install into the same virtual environment used to render (see Quick Start).
 
 ## File Structure
 

@@ -88,6 +88,11 @@ def escape_html(text):
     return html.escape(text).replace('\n', '<br>')
 
 
+def on_timeline_change():
+    st.session_state.elapsed_time = st.session_state.timeline_scrubber
+    st.session_state.is_playing = False
+
+
 # ===== SCENE RENDERER =====
 def render_scene_renderer():
     """Original Scene Title Card Renderer."""
@@ -122,7 +127,7 @@ def render_scene_renderer():
     left_col, right_col = st.columns([8, 4])
 
     with left_col:
-        st.markdown(f"""
+        st.html(f"""
         <div class="viewport-container">
         <div style="background:#0d1117;border:1px solid #30363d;border-radius:24px;padding:1.5rem;box-shadow:0 25px 50px -12px rgba(0,0,0,0.25);">
             <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:1rem;font-size:12px;color:#8b949e;">
@@ -277,14 +282,20 @@ def render_scene_renderer():
             }}
         }})();
         </script>
-        """, unsafe_allow_html=True)
+        """, unsafe_allow_javascript=True)
         
         # Timeline scrubber
-        new_time = st.slider("Timeline", 0.0, 4.0, st.session_state.elapsed_time, 0.01, key="timeline_scrubber", label_visibility="collapsed")
-        if new_time != st.session_state.elapsed_time:
-            st.session_state.elapsed_time = new_time
-            st.session_state.is_playing = False
-            st.rerun()
+        st.session_state.timeline_scrubber = st.session_state.elapsed_time
+        st.slider(
+            "Timeline",
+            0.0,
+            4.0,
+            st.session_state.timeline_scrubber,
+            0.01,
+            key="timeline_scrubber",
+            on_change=on_timeline_change,
+            label_visibility="collapsed",
+        )
         
         # Play/Pause
         if st.button("❚❚ Pause" if st.session_state.is_playing else "▶ Play", key="play_pause", use_container_width=True):

@@ -256,9 +256,14 @@ def build_plan(prices: dict) -> dict:
                     "text_position": "center",
                     "text_size": 56,
                     "text_color": "#ffd700",
+                    "text_shadow_color": "#000000",
                     "fade_in": 0.5,
                     "fade_out": 0.5,
-                    "ken_burns": {"enabled": True, "zoom_start": 1.0, "zoom_end": 1.08},
+                    "ken_burns": {
+                    "enabled": True,
+                    "zoom_start": 1.0,
+                    "zoom_end": 1.08
+                    },
                     "blur_background": True,
                     "fit": "cover",
                     "text_wrap_width": 28,
@@ -270,37 +275,47 @@ def build_plan(prices: dict) -> dict:
                 "color": "#1a1a2e",
                 "text": f"24K Gold: {gold_24k_str} / 10g",
                 "voice_text": f"Gold 24 Karat at {format_inr_words(prices['gold_24k'])} rupees per ten grams.",
-                "transform": {
-                    "text_position": "center",
-                    "text_size": 64,
-                    "text_color": "#ffd700",
-                    "fade_in": 0.4,
-                    "fade_out": 0.4,
-                    "blur_background": True,
-                    "ken_burns": {"enabled": True, "zoom_start": 1.0, "zoom_end": 1.12, "pan_x": 0.5, "pan_y": 0.5},
-                    "fit": "cover",
-                    "text_wrap_width": 28,
-                    "text_shadow": True,
-                    "text_bg_opacity": 0.5
-                }
+               "transform": {
+                                   "text_position": "center",
+                                   "text_size": 56,
+                                   "text_color": "#ffd700",
+                                   "text_shadow_color": "#000000",
+                                   "fade_in": 0.5,
+                                   "fade_out": 0.5,
+                                   "ken_burns": {
+                                   "enabled": True,
+                                   "zoom_start": 1.0,
+                                   "zoom_end": 1.08
+                                   },
+                                   "blur_background": True,
+                                   "fit": "cover",
+                                   "text_wrap_width": 28,
+                                   "text_shadow": True,
+                                   "text_bg_opacity": 0.6
+               }
             },
             {
                 "color": "#0d1117",
                 "text": f"22K Gold: {gold_22k_str} / 10g",
                 "voice_text": f"Gold 22 Karat at {format_inr_words(prices['gold_22k'])} rupees.",
-                "transform": {
-                    "text_position": "center",
-                    "text_size": 64,
-                    "text_color": "#e8c547",
-                    "fade_in": 0.4,
-                    "fade_out": 0.4,
-                    "blur_background": True,
-                    "ken_burns": {"enabled": True, "zoom_start": 1.0, "zoom_end": 1.12, "pan_x": 0.5, "pan_y": 0.5},
-                    "fit": "cover",
-                    "text_wrap_width": 28,
-                    "text_shadow": True,
-                    "text_bg_opacity": 0.5
-                }
+            "transform": {
+                                "text_position": "center",
+                                "text_size": 56,
+                                "text_color": "#ffd700",
+                                "text_shadow_color": "#000000",
+                                "fade_in": 0.5,
+                                "fade_out": 0.5,
+                                "ken_burns": {
+                                "enabled": True,
+                                "zoom_start": 1.0,
+                                "zoom_end": 1.08
+                                },
+                                "blur_background": True,
+                                "fit": "cover",
+                                "text_wrap_width": 28,
+                                "text_shadow": True,
+                                "text_bg_opacity": 0.6
+                            }
             },
             {
                 "color": "#1a1a2e",
@@ -308,10 +323,11 @@ def build_plan(prices: dict) -> dict:
                 "voice_text": f"Gold 18 Karat at {format_inr_words(prices['gold_18k'])} rupees.",
                 "transform": {
                     "text_position": "center",
-                    "text_size": 64,
-                    "text_color": "#daa520",
-                    "fade_in": 0.4,
-                    "fade_out": 0.4,
+                    "text_size": 56,
+                    "text_color": "#ffd700",
+                    "text_shadow_color": "#000000",
+                    "fade_in": 0.5,
+                    "fade_out": 0.5,
                     "blur_background": True,
                     "ken_burns": {"enabled": True, "zoom_start": 1.0, "zoom_end": 1.12, "pan_x": 0.5, "pan_y": 0.5},
                     "fit": "cover",
@@ -326,10 +342,11 @@ def build_plan(prices: dict) -> dict:
                 "voice_text": f"Silver at {format_inr_words(prices['silver_kg'])} rupees per kilogram.",
                 "transform": {
                     "text_position": "center",
-                    "text_size": 64,
+                    "text_size": 56,
                     "text_color": "#c0c0c0",
-                    "fade_in": 0.4,
-                    "fade_out": 0.4,
+                    "text_shadow_color": "#000000",
+                    "fade_in": 0.5,
+                    "fade_out": 0.5,
                     "blur_background": True,
                     "ken_burns": {"enabled": True, "zoom_start": 1.0, "zoom_end": 1.12, "pan_x": 0.5, "pan_y": 0.5},
                     "fit": "cover",
@@ -346,6 +363,7 @@ def build_plan(prices: dict) -> dict:
                     "text_position": "center",
                     "text_size": 70,
                     "text_color": "#ef7a0c",
+                    "text_shadow_color": "#000000",
                     "fade_in": 0.5,
                     "fade_out": 0.5,
                     "blur_background": True,
@@ -364,8 +382,9 @@ def build_plan(prices: dict) -> dict:
                     "text_position": "center",
                     "text_size": 60,
                     "text_color": "#1e90ff",
-                    "fade_in": 0.4,
-                    "fade_out": 0.4,
+                    "text_shadow_color": "#000000",
+                    "fade_in": 0.5,
+                    "fade_out": 0.5,
                     "blur_background": True,
                     "ken_burns": {"enabled": True, "zoom_start": 1.0, "zoom_end": 1.12, "pan_x": 0.5, "pan_y": 0.5},
                     "fit": "cover",
@@ -382,6 +401,7 @@ def build_plan(prices: dict) -> dict:
                     "text_position": "center",
                     "text_size": 60,
                     "text_color": "#00ff88",
+                    "text_shadow_color": "#000000",
                     "fade_in": 0.5,
                     "fade_out": 0.5,
                     "blur_background": True,

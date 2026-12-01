@@ -365,6 +365,29 @@ def apply_gloccy_effects(
         if info["duration"] > seconds:
             seconds = min(seconds, info["duration"])
     
+    if preset_name.lower() in ("", "none"):
+        cmd = [ffmpeg, "-y"]
+        if start_time > 0:
+            cmd += ["-ss", str(start_time)]
+        cmd += ["-i", str(input_path)]
+        if seconds and seconds > 0:
+            cmd += ["-t", str(seconds)]
+        cmd += [
+            "-vf", f"scale={width}:{height},format=yuv420p",
+            "-r", "30",
+            "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+            "-profile:v", "high", "-pix_fmt", "yuv420p", "-movflags", "+faststart",
+        ]
+        if keep_audio:
+            cmd += ["-map", "0:a?", "-c:a", "aac", "-b:a", "192k"]
+        else:
+            cmd += ["-an"]
+        cmd.append(str(output_path))
+        print("Downloading without effect...")
+        subprocess.run(cmd, check=True)
+        print(f"Created video: {output_path}")
+        return
+    
     filter_graph, out_label = build_gloccy_filter(preset_name, width, height)
     
     cmd = [ffmpeg, "-y"]
@@ -455,8 +478,8 @@ Examples:
     parser.add_argument("--out", type=Path, help="Output path for single URL (default: assets/videos/gloccy_<id>.mp4)")
     parser.add_argument("--out-dir", type=Path, default=ROOT / "assets" / "videos" / "gloccy",
                         help="Output directory for batch mode (default: assets/videos/gloccy)")
-    parser.add_argument("--preset", choices=list(GLOCY_PRESETS.keys()), default="glossy",
-                        help="Gloccy effect preset (default: glossy)")
+    parser.add_argument("--preset", choices=["none"] + list(GLOCY_PRESETS.keys()), default="glossy",
+                        help="Gloccy effect preset (default: glossy). Use 'none' for no effect.")
     parser.add_argument("--seconds", type=float, default=5.0,
                         help="Trim length in seconds (default 5). Use 0 to keep full clip.")
     parser.add_argument("--width", type=int, default=1080, help="Target width (default 1080)")

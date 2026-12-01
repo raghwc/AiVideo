@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+from functools import lru_cache
 import json
 import os
 import re
@@ -35,6 +36,109 @@ def binary(name: str) -> str:
     if found:
         return found
     raise RuntimeError(f"'{name}' was not found. Install FFmpeg first.")
+
+
+@lru_cache(maxsize=1)
+def ffmpeg_has_drawtext() -> bool:
+    result = subprocess.run(
+        [binary("ffmpeg"), "-hide_banner", "-filters"],
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    return any(
+        len(fields := line.split()) > 1 and fields[1] == "drawtext"
+        for line in (result.stdout + result.stderr).splitlines()
+    )
+
+
+def create_text_overlay(
+    text: str,
+    output: Path,
+    width: int,
+    height: int,
+    font_file: Path,
+    size: int,
+    color: str,
+    align: str,
+    position: str,
+    transform: dict,
+) -> None:
+    try:
+        from PIL import Image, ImageColor, ImageDraw, ImageFont
+    except ImportError as error:
+        raise RuntimeError(
+            "This FFmpeg build lacks drawtext. Install Pillow or use an FFmpeg "
+            "build with libfreetype support."
+        ) from error
+
+    font = (
+        ImageFont.truetype(str(font_file), size=size)
+        if font_file.exists()
+        else ImageFont.load_default(size=size)
+    )
+    align = align if align in {"left", "center", "right"} else "center"
+    pad = int(transform.get("text_padding", 24))
+    bg_opacity = max(0.0, min(1.0, float(transform.get("text_bg_opacity", 0.45))))
+    shadow = bool(transform.get("text_shadow", True))
+    canvas = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(canvas)
+    bbox = draw.multiline_textbbox((0, 0), text, font=font, align=align, spacing=4)
+    text_width, text_height = bbox[2] - bbox[0], bbox[3] - bbox[1]
+
+    if align == "right":
+        text_x = width - text_width - pad
+    elif align == "left":
+        text_x = pad
+    else:
+        text_x = (width - text_width) / 2
+
+    if position == "center":
+        text_y = (height - text_height) / 2
+    elif position == "lower_third":
+        text_y = height * 0.78
+    elif position == "bottom":
+        text_y = height - text_height - pad
+    elif position == "top":
+        text_y = pad
+    else:
+        x_value = transform.get("text_x", "(w-text_w)/2")
+        y_value = transform.get("text_y", "(h-text_h)/2")
+        try:
+            if align not in {"left", "right"} and x_value != "(w-text_w)/2":
+                text_x = float(x_value)
+            if y_value != "(h-text_h)/2":
+                text_y = float(y_value)
+        except (TypeError, ValueError) as error:
+            raise ValueError(
+                "Pillow text fallback supports numeric text_x/text_y positions only."
+            ) from error
+
+    left, top = text_x - pad, text_y - pad
+    right, bottom = text_x + text_width + pad, text_y + text_height + pad
+    draw.rectangle(
+        (left, top, right, bottom),
+        fill=(0, 0, 0, round(bg_opacity * 255)),
+    )
+    origin = (text_x - bbox[0], text_y - bbox[1])
+    if shadow:
+        draw.multiline_text(
+            (origin[0] + 2, origin[1] + 2),
+            text,
+            font=font,
+            fill=(0, 0, 0, 204),
+            align=align,
+            spacing=4,
+        )
+    draw.multiline_text(
+        origin,
+        text,
+        font=font,
+        fill=ImageColor.getcolor(color, "RGBA"),
+        align=align,
+        spacing=4,
+    )
+    canvas.save(output)
 
 
 def run(command: list[str]) -> None:
@@ -93,37 +197,40 @@ def render_scene(scene: dict, index: int, plan: dict, workdir: Path) -> Path:
             if f.suffix.lower() in ['.jpg', '.jpeg', '.png', '.webp']
         ]) if photos_dir.exists() else []
 
-        if not image_files:
-            raise FileNotFoundError(f"No images found in photos directory: {photos_dir}")
-        # Calculate segments needed for the scene duration
-        num_segments = int(duration / image_interval) + (1 if duration % image_interval > 0 else 0)
-        segments = []
-        for i in range(num_segments):
-            seg_start = i * image_interval
-            seg_dur = min(image_interval, duration - seg_start)
-            if seg_dur > 0:
-                img = image_files[i % len(image_files)]
-                segments.append((img, seg_dur))
+        if image_files:
+            # Calculate segments needed for the scene duration
+            num_segments = int(duration / image_interval) + (1 if duration % image_interval > 0 else 0)
+            segments = []
+            for i in range(num_segments):
+                seg_start = i * image_interval
+                seg_dur = min(image_interval, duration - seg_start)
+                if seg_dur > 0:
+                    img = image_files[i % len(image_files)]
+                    segments.append((img, seg_dur))
 
-        # Build input args for each image segment
-        input_args = []
-        for img, seg_dur in segments:
-            input_args.extend(["-loop", "1", "-t", str(seg_dur), "-i", str(img)])
+            # Build input args for each image segment
+            input_args = []
+            for img, seg_dur in segments:
+                input_args.extend(["-loop", "1", "-t", str(seg_dur), "-i", str(img)])
 
-        # Build filter to scale/pad each segment and concatenate
-        filter_parts = []
-        for i in range(len(segments)):
-            filter_parts.append(
-                f"[{i}:v]scale={width}:{height}:force_original_aspect_ratio=decrease,"
-                f"pad={width}:{height}:(ow-iw)/2:(oh-ih)/2,setsar=1,format=yuv420p[v{i}]"
-            )
-        concat_inputs = "".join(f"[v{i}]" for i in range(len(segments)))
-        filter_parts.append(f"{concat_inputs}concat=n={len(segments)}:v=1:a=0[vcat]")
+            # Build filter to scale/pad each segment and concatenate
+            filter_parts = []
+            for i in range(len(segments)):
+                filter_parts.append(
+                    f"[{i}:v]scale={width}:{height}:force_original_aspect_ratio=decrease,"
+                    f"pad={width}:{height}:(ow-iw)/2:(oh-ih)/2,setsar=1,format=yuv420p[v{i}]"
+                )
+            concat_inputs = "".join(f"[v{i}]" for i in range(len(segments)))
+            filter_parts.append(f"{concat_inputs}concat=n={len(segments)}:v=1:a=0[vcat]")
 
-        # Store the concat filter and segment count for later use
-        scene["_concat_filter"] = ";".join(filter_parts)
-        scene["_num_image_segments"] = len(segments)
-        label = "[vcat]"
+            # Store the concat filter and segment count for later use
+            scene["_concat_filter"] = ";".join(filter_parts)
+            scene["_num_image_segments"] = len(segments)
+            label = "[vcat]"
+        else:
+            input_args = ["-f", "lavfi", "-i",
+                          f"color=c={scene['color']}:s={width}x{height}:r={fps}"]
+            label = "[0:v]"
     elif scene.get("video"):
         video = ROOT / scene["video"]
         if video.exists():
@@ -238,64 +345,89 @@ def render_scene(scene: dict, index: int, plan: dict, workdir: Path) -> Path:
     if text:
         wrap_width = int(transform.get("text_wrap_width", 40))
         wrapped_text = "\n".join(textwrap.wrap(str(text), width=wrap_width))
-        text_file = workdir / f"scene-{index:03d}.txt"
-        text_file.write_text(wrapped_text, encoding="utf-8")
         font_file = transform.get("text_font") or plan.get("font_file")
         if not font_file:
             font_file = DEFAULT_HINDI_FONT if plan.get("language") == "hi" else DEFAULT_ENGLISH_FONT
         font_file = Path(font_file)
-        font_option = f":fontfile='{font_file}'" if font_file.exists() else ""
         color = transform.get("text_color", TEXT_COLORS[(index - 1) % len(TEXT_COLORS)])
         size = int(transform.get("text_size", max(28, width // 24)))
         align = transform.get("text_align", "center")
         position = transform.get("text_position", "center")
-        pad = int(transform.get("text_padding", 24))
-        bg_opacity = max(0.0, min(1.0, float(transform.get("text_bg_opacity", 0.45))))
-        shadow = bool(transform.get("text_shadow", True))
-
         tfi = float(transform.get("text_fade_in", 0))
         tfo = float(transform.get("text_fade_out", 0))
-        alpha_parts = []
-        if tfi > 0:
-            alpha_parts.append(f"if(lt(t,{tfi}),t/{tfi},1)")
-        if tfo > 0:
-            alpha_start = max(0.0, duration - tfo)
-            alpha_parts.append(f"if(gt(t,{alpha_start}),({duration}-t)/{tfo},1)")
-        alpha_expr = "*".join(alpha_parts) if alpha_parts else "1"
+        if ffmpeg_has_drawtext():
+            text_file = workdir / f"scene-{index:03d}.txt"
+            text_file.write_text(wrapped_text, encoding="utf-8")
+            font_option = f":fontfile='{font_file}'" if font_file.exists() else ""
+            pad = int(transform.get("text_padding", 24))
+            bg_opacity = max(0.0, min(1.0, float(transform.get("text_bg_opacity", 0.45))))
+            shadow = bool(transform.get("text_shadow", True))
 
-        if position == "center":
-            x_expr = "(w-text_w)/2"
-            y_expr = "(h-text_h)/2"
-        elif position == "lower_third":
-            x_expr = "(w-text_w)/2"
-            y_expr = "h*0.78"
-        elif position == "bottom":
-            x_expr = "(w-text_w)/2"
-            y_expr = f"h-text_h-{pad}"
-        elif position == "top":
-            x_expr = "(w-text_w)/2"
-            y_expr = str(pad)
+            alpha_parts = []
+            if tfi > 0:
+                alpha_parts.append(f"if(lt(t,{tfi}),t/{tfi},1)")
+            if tfo > 0:
+                alpha_start = max(0.0, duration - tfo)
+                alpha_parts.append(f"if(gt(t,{alpha_start}),({duration}-t)/{tfo},1)")
+            alpha_expr = "*".join(alpha_parts) if alpha_parts else "1"
+
+            if position == "center":
+                x_expr = "(w-text_w)/2"
+                y_expr = "(h-text_h)/2"
+            elif position == "lower_third":
+                x_expr = "(w-text_w)/2"
+                y_expr = "h*0.78"
+            elif position == "bottom":
+                x_expr = "(w-text_w)/2"
+                y_expr = f"h-text_h-{pad}"
+            elif position == "top":
+                x_expr = "(w-text_w)/2"
+                y_expr = str(pad)
+            else:
+                x_expr = str(transform.get("text_x", "(w-text_w)/2"))
+                y_expr = str(transform.get("text_y", "(h-text_h)/2"))
+            if align == "right":
+                x_expr = f"w-text_w-{pad}"
+            elif align == "left":
+                x_expr = str(pad)
+
+            shadow_part = ":shadowcolor=black@0.8:shadowx=2:shadowy=2" if shadow else ""
+            out = f"[v{counter}]"
+            counter += 1
+            filter_parts.append(
+                f"{cur}drawtext=textfile='{text_file}':expansion=none{font_option}:fontcolor={color}:"
+                f"fontsize={size}:alpha='{alpha_expr}'{shadow_part}:x={x_expr}:y={y_expr}:"
+                f"box=1:boxcolor=black@{bg_opacity}:boxborderw={pad}{out}"
+            )
+            cur = out
         else:
-            x_expr = str(transform.get("text_x", "(w-text_w)/2"))
-            y_expr = str(transform.get("text_y", "(h-text_h)/2"))
-        if align == "right":
-            x_expr = f"w-text_w-{pad}"
-        elif align == "left":
-            x_expr = str(pad)
+            text_image = workdir / f"scene-{index:03d}-text.png"
+            create_text_overlay(
+                wrapped_text, text_image, width, height, font_file,
+                size, color, align, position, transform,
+            )
+            text_input_index = input_args.count("-i")
+            input_args.extend(["-loop", "1", "-t", str(duration), "-i", str(text_image)])
 
-        shadow_part = ":shadowcolor=black@0.8:shadowx=2:shadowy=2" if shadow else ""
-        out = f"[v{counter}]"
-        counter += 1
-        filter_parts.append(
-            f"{cur}drawtext=textfile='{text_file}':expansion=none{font_option}:fontcolor={color}:"
-            f"fontsize={size}:alpha='{alpha_expr}'{shadow_part}:x={x_expr}:y={y_expr}:"
-            f"box=1:boxcolor=black@{bg_opacity}:boxborderw={pad}{out}"
-        )
-        cur = out
+            text_filters = [f"[{text_input_index}:v]format=rgba"]
+            if tfi > 0:
+                text_filters.append(f"fade=t=in:st=0:d={tfi}:alpha=1")
+            if tfo > 0:
+                text_filters.append(
+                    f"fade=t=out:st={max(0.0, duration - tfo)}:d={tfo}:alpha=1"
+                )
+            filter_parts.append(f"{','.join(text_filters)}[text_overlay]")
+
+            out = f"[v{counter}]"
+            counter += 1
+            filter_parts.append(
+                f"{cur}[text_overlay]overlay=0:0:shortest=1:format=auto{out}"
+            )
+            cur = out
 
     filter_graph = ";".join(filter_parts)
 
-    # Use filter_complex when we have multiple inputs (image rotation)
+    # Use filter_complex for image rotation or a separate text-overlay input.
     if len(input_args) > 2 and "-loop" in input_args:
         # Multiple image inputs for rotation - use filter_complex
         # cur holds the final output label (e.g. [v9])

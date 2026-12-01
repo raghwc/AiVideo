@@ -6,6 +6,9 @@ torchaudio==2.2.2
 # Voice cloning - Coqui TTS with XTTS v2
 TTS==0.22.0
 
+# Per-scene narration for the gold price video renderer
+edge-tts
+
 # Audio processing
 librosa
 soundfile
@@ -14,6 +17,7 @@ pydub
 # Video processing
 opencv-contrib-python
 ffmpeg-python
+Pillow>=10.1
 # System dependency: ffmpeg (brew install ffmpeg / apt install ffmpeg)
 
 # Utilities
