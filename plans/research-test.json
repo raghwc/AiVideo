@@ -1,0 +1,131 @@
+{
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "topic": {
+    "rank": 1,
+    "video_id": "169ZzvPxvvM",
+    "url": "https://www.youtube.com/watch?v=169ZzvPxvvM",
+    "title": "GTA 6 GAMEPLAY",
+    "description": "Gameplay overview and video production research brief for Grand Theft Auto VI (GTA 6), launched November 19, 2026 by Rockstar Games.",
+    "channel": "Stock Talks with Raghav",
+    "channel_id": "",
+    "published_at": "2026-11-19T00:00:00Z",
+    "category_id": "20",
+    "thumbnail": "https://i.ytimg.com/vi/169ZzvPxvvM/hqdefault.jpg",
+    "views": 17422300,
+    "likes": 764968,
+    "comments": 46274,
+    "duration": "PT5M0S"
+  },
+  "language": "en",
+  "language_name": "English",
+  "voice": "en-US-GuyNeural",
+  "font_file": "/System/Library/Fonts/Supplemental/Arial.ttf",
+  "research_prompt": "Research this topic thoroughly using the latest information available as of 2026-11-21. Search multiple sources, and cross-check facts before including them.\n\nCover these sections:\n\n1. WHAT\n- What is GTA 6? Explain in simple words for beginners.\n- Who is behind it (creator, company, team)?\n- Current status as of today.\n\n2. WHY\n- Why is it popular or talked about right now?\n- Why do people care about it?\n- Why was it delayed, changed, or controversial (if relevant)?\n\n3. TIMELINE\n- Key events and milestones with exact dates.\n\n4. KEY DETAILS\n- Main features, facts, and highlights.\n- How it differs from previous version or competitors.\n- Confirmed facts vs. rumors or leaks (label each clearly).\n\n5. IMPACT AND WHAT'S NEXT\n- Who it affects and how.\n- What could happen next.\n\n6. VIDEO-READY OUTPUT\n- 5 surprising facts most people don't know.\n- A 5-minute video script with a strong hook, main points, and conclusion.\n- 5 catchy title ideas and 1 thumbnail idea.\n\nRules:\n- Use only the most recent information and mention the date of each source.\n- List the sources (with links) for every major fact.\n- If something is unconfirmed, say so. Do not guess.\n- Keep the language simple and engaging.",
+  "content_brief": {
+    "Topic": "GTA 6 GAMEPLAY",
+    "Main points": [
+      "Grand Theft Auto VI launched on November 19, 2026 on PS5 and Xbox Series X|S",
+      "Set in Leonida and a modern Vice City with dual protagonists Jason and Lucia",
+      "Built on Rockstar's RAGE engine with dynamic weather, persistent rain puddles, rooftop/lamp-post runoff, rooftop ladders, and 62 bird species.",
+      "GTA 6 launched without a full first-person mode (except when aiming certain weapons) to prioritize third-person animation quality, while multiplayer/online is projected for late 2027."
+    ],
+    "Important facts": [
+      "Developer/Publisher: Rockstar Games (label of Take-Two Interactive)",
+      "Launch Date: November 19, 2026 (PS5 and Xbox Series X|S launch)",
+      "Estimated Day-One Retail Sales: $3.79 billion across global storefronts",
+      "Projected GTA 6 Online Window: Late 2027",
+      "Dual protagonists Jason and Lucia with character switching for most of the game"
+    ],
+    "Opinion or message": "GTA 6 delivers unprecedented open-world detail and dual-protagonist gameplay in a modern setting, setting a new standard for open-world action games.",
+    "Video duration": "5 minutes",
+    "Tone": "informative and engaging",
+    "Ending question": "Which GTA 6 gameplay feature are you most excited to try first in Vice City? Let me know in the comments!"
+  },
+  "script": "After a thirteen-year wait since GTA V, Grand Theft Auto VI has officially launched on November 19, 2026, for PS5 and Xbox Series X|S. Set in the state of Leonida and a modern Vice City, GTA 6 puts you in control of dual protagonists, Jason and Lucia. For most of the campaign, you can switch between them, build their relationship through calls, texts, dates, and gym visits, and even team up for smaller crimes like liquor store robberies. Gameplay progression feels more layered too—starting with lighter vehicle thefts and lockpicking before unlocking tools for tougher rides, and scouting targets for alternative entry points, safe codes, or camera workarounds before making a move. Under the hood, Rockstar's RAGE engine brings dynamic weather where storms cut visibility and boost wind, heavy rain forms persistent puddles with runoff from rooftops and lamp posts, and sunlight can even bring out rainbows. There are also 62 bird species to spot with binoculars and small world touches like asking to pet a dog. Notably, like GTA V, GTA 6 prioritizes third-person animation without a full first-person mode (except when aiming certain weapons), and online multiplayer isn't expected until late 2027. Which GTA 6 gameplay feature are you most excited to try first in Vice City? Let me know in the comments!",
+  "scenes": [
+    {
+      "color": "#111827",
+      "duration": 50,
+      "text": "GTA 6 GAMEPLAY: Leonida, Vice City & Dual Protagonists Jason and Lucia",
+      "image": "assets/backgrounds/selected-topic/scene-01-1.jpg"
+    },
+    {
+      "color": "#1E1B4B",
+      "duration": 70,
+      "text": "Character Switching, Relationship Moments & Robbery Scouting",
+      "image": "assets/backgrounds/selected-topic/scene-02-1.jpg"
+    },
+    {
+      "color": "#0F172A",
+      "duration": 70,
+      "text": "RAGE Engine Weather, Persistent Puddles, Runoff & 62 Bird Species",
+      "image": "assets/backgrounds/selected-topic/scene-03-1.jpg"
+    },
+    {
+      "color": "#1E293B",
+      "duration": 60,
+      "text": "Launch Context: Nov 19, 2026 Release & $3.79B Day-One Retail Estimate",
+      "image": "assets/backgrounds/selected-topic/scene-04-1.jpg"
+    },
+    {
+      "color": "#1E293B",
+      "duration": 60,
+      "text": "Dual Protagonists & Relationship Actions",
+      "image": "assets/backgrounds/selected-topic/scene-05-1.jpg"
+    },
+    {
+      "color": "#34495e",
+      "duration": 60,
+      "text": "Dual Protagonists & Relationship Actions",
+      "image": "assets/backgrounds/selected-topic/scene-06-1.jpg"
+    },
+    {
+      "color": "#1f458b",
+      "duration": 60,
+      "text": "Dual Protagonists & Relationship Actions",
+      "image": "assets/backgrounds/selected-topic/scene-07-1.png"
+    },
+    {
+      "color": "#2980b9",
+      "duration": 60,
+      "text": "Dual Protagonists & Relationship Actions",
+      "image": "assets/backgrounds/selected-topic/scene-08-1.jpg"
+    },
+    {
+      "color": "#1e293b",
+      "duration": 60,
+      "text": "Dual Protagonists & Relationship Actions",
+      "image": "assets/backgrounds/selected-topic/scene-09-1.jpg"
+    },
+    {
+      "color": "#1e293b",
+      "duration": 60,
+      "text": "Dual Protagonists & Relationship Actions",
+      "image": "assets/backgrounds/selected-topic/scene-10-1.jpg"
+    }
+  ],
+  "photos_directory": "assets/backgrounds/selected-topic",
+  "output": "output/tulasi-vivah-2026.mp4",
+  "research": {
+    "generated_at": "2026-11-21T14:54:00",
+    "mode": "complete",
+    "model": "gemini",
+    "sources": [
+      {
+        "title": "Grand Theft Auto VI Launch & Gameplay Overview",
+        "url": "https://www.rockstargames.com/",
+        "date": "2026-11-19"
+      },
+      {
+        "title": "Take-Two Interactive Launch & Sales Coverage",
+        "url": "https://www.take2games.com/",
+        "date": "2026-11-20"
+      }
+    ],
+    "brief": "plans/research-brief.md",
+    "markdown": "plans/research-brief.md",
+    "warnings": []
+  }
+}

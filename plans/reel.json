@@ -1,0 +1,361 @@
+{
+  "topic": {
+    "title": "Real Madrid 5-1 PSV: Mourinho's Halftime Masterclass & Bellingham Wonder Goal",
+    "description": "Real Madrid INCREDIBLE comeback! 0-1 down at halftime → 5 second-half goals. Bellingham outside-foot volley (Goal of Season?), Mbappé brace (scored in ALL 5 UCL games), Vinícius finishes it. Mourinho's triple sub changes everything!",
+    "published_at": "2026-11-25",
+    "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-madrid-psv-j5-champions-league-24-11-2026",
+    "channel": "Real Madrid / UEFA Champions League"
+  },
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "language": "en",
+  "language_name": "English",
+  "voice": "en-US-AriaNeural",
+  "font_file": "fonts/NotoSans-Bold.ttf",
+  "voice_engine": "edge",
+  "voice_sample": null,
+  "content_brief": {
+    "Topic": "Real Madrid 5-1 PSV: Epic Comeback, Bellingham Wonder Goal, Mbappé Brace",
+    "Main points": [
+      "Champions League Matchday 5: Real Madrid vs PSV at Bernabéu (Nov 24, 2026)",
+      "Halftime: PSV 1-0 up (Perišić penalty), Madrid 0 shots on target",
+      "Mourinho triple halftime sub: Bellingham, Huijsen, Konaté ON",
+      "50': Valverde equalizer (Güler backheel assist)",
+      "60': Bellingham WONDER GOAL - flicked left, tapped right, outside-foot volley",
+      "64': Mbappé 3-1 (scored in ALL 5 UCL games this season)",
+      "84': Mbappé BRACE (Brahim Díaz assist, stepover finish)",
+      "87': Vinícius Júnior 5-1 (Bellingham assist)",
+      "Real Madrid: Perfect 5/5 UCL wins, top of table (15 pts, +10 GD)",
+      "PSV: First time conceding 5 in European competition"
+    ],
+    "Important facts": [
+      "Bellingham started on bench, brought at halftime, scored winner 14 mins later",
+      "Bellingham: 'I didn't know what I did' - humble about wonder goal",
+      "Mbappé: 5 goals in 5 UCL games, 76 career UCL goals",
+      "Madrid: 10 straight wins all comps, 9-0 at Bernabéu 2026/27",
+      "Arda Güler: 2 assists in 14 minutes (Valverde, Mbappé)",
+      "PSV never conceded 5 in Europe before this match",
+      "Madrid first team with 0 shots on target in first half under Mourinho",
+      "Player of Match: Kylian Mbappé (2 goals, constant threat)"
+    ],
+    "Opinion or message": "Mourinho's tactical genius + Galácticos 2.0 individual brilliance = unstoppable force. This Madrid side looks like serious UCL contenders.",
+    "Video duration": "60 seconds",
+    "Tone": "High energy, awe-struck, celebratory",
+    "Ending question": "Was Bellingham's volley better than Mbappé's brace? Comment!"
+  },
+  "script": "0-1 down at halftime. Then MOURINHO'S TRIPLE SUB changes EVERYTHING. 5 goals in 37 minutes! Bellingham scores the GOAL OF THE SEASON! Real Madrid 5-1 PSV! Champions League Matchday 5. Bernabéu. Perišić penalty puts PSV 1-0 up at halftime. Madrid have ZERO shots on target first half. Then Mourinho brings on Bellingham, Huijsen, Konaté. 50th minute: Güler backheel → VALVERDE EQUALIZER! 60th minute: BELLINGHAM WONDER GOAL - flicks it left, taps right, OUTSIDE FOOT VOLLEY into top corner! Even Bellingham says 'I didn't know what I did!' 64th minute: MBAPPÉ makes it 3-1 - scores in ALL 5 UCL games! 84th minute: MBAPPÉ BRACE - stepover past keeper! 87th minute: VINÍCIUS JÚNIOR finishes it 5-1! Madrid top of table, 15/15 points, 10 straight wins! Mourinho's masterclass. Galácticos 2.0 are BACK. Bellingham's goal is already Goal of the Season favorite. Was Bellingham's volley better than Mbappé's brace? Comment below!",
+  "scenes": [
+    {
+      "color": "#BF360C",
+      "duration": 4,
+      "text": "0-1 to 5-1! MOURINHO MASTERCLASS! 🤯",
+      "transform": {
+        "fade_in": 0.3,
+        "fade_out": 0.3,
+        "text_wrap_width": 35,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        }
+      },
+      "source_video_urls": [
+        "https://www.youtube.com/shorts/VIDEO_ID_MOURINHO_REACTION",
+        "https://www.instagram.com/reel/REEL_ID_MOURINHO_REACTION"
+      ],
+      "image": "assets/backgrounds/real-madrid-5-1-psv-mourinho-s-halftime/scene-01-1.jpg"
+    },
+    {
+      "color": "#1565C0",
+      "duration": 5,
+      "text": "UCL Matchday 5 | Bernabéu | Nov 24, 2026",
+      "transform": {
+        "fade_in": 0.3,
+        "fade_out": 0.3,
+        "text_wrap_width": 35,
+        "fit": "cover",
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        }
+      },
+      "source_video_urls": [
+        "https://www.youtube.com/shorts/VIDEO_ID_MATCH_INTRO",
+        "https://www.instagram.com/reel/REEL_ID_MATCH_INTRO"
+      ],
+      "video": "assets/videos/real-madrid-5-1-psv-mourinho-s-halftime/scene-01.mp4",
+      "image": "assets/backgrounds/real-madrid-5-1-psv-mourinho-s-halftime/scene-02-1.jpg"
+    },
+    {
+      "color": "#BF360C",
+      "duration": 5,
+      "text": "HT: PSV 1-0 (Perišić Pen) | Madrid 0 Shots on Target",
+      "transform": {
+        "fade_in": 0.3,
+        "fade_out": 0.3,
+        "text_wrap_width": 35,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        }
+      },
+      "source_video_urls": [
+        "https://www.youtube.com/shorts/VIDEO_ID_HALFTIME_STATS",
+        "https://www.instagram.com/reel/REEL_ID_HALFTIME_STATS"
+      ],
+      "image": "assets/backgrounds/real-madrid-5-1-psv-mourinho-s-halftime/scene-03-1.webp"
+    },
+    {
+      "color": "#0D47A1",
+      "duration": 5,
+      "text": "TRIPLE SUB: Bellingham + Huijsen + Konaté ON! 🔄",
+      "transform": {
+        "fade_in": 0.3,
+        "fade_out": 0.3,
+        "text_wrap_width": 35,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        }
+      },
+      "source_video_urls": [
+        "https://www.youtube.com/shorts/VIDEO_ID_TRIPLE_SUB",
+        "https://www.instagram.com/reel/REEL_ID_TRIPLE_SUB"
+      ],
+      "image": "assets/backgrounds/real-madrid-5-1-psv-mourinho-s-halftime/scene-04-1.webp"
+    },
+    {
+      "color": "#2E7D32",
+      "duration": 5,
+      "text": "50': Valverde Equalizer (Güler Backheel Assist) ⚽",
+      "transform": {
+        "fade_in": 0.3,
+        "fade_out": 0.3,
+        "text_wrap_width": 35,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        }
+      },
+      "source_video_urls": [
+        "https://www.youtube.com/shorts/VIDEO_ID_VALVERDE_GOAL",
+        "https://www.instagram.com/reel/REEL_ID_VALVERDE_GOAL"
+      ],
+      "image": "assets/backgrounds/real-madrid-5-1-psv-mourinho-s-halftime/scene-05-1.jpg"
+    },
+    {
+      "color": "#BF360C",
+      "duration": 7,
+      "text": "60': BELLINGHAM WONDER GOAL! Outside-Foot Volley! 🌟",
+      "transform": {
+        "fade_in": 0.3,
+        "fade_out": 0.3,
+        "text_wrap_width": 35,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        }
+      },
+      "source_video_urls": [
+        "https://www.youtube.com/shorts/VIDEO_ID_BELLINGHAM_VOLLEY",
+        "https://www.instagram.com/reel/REEL_ID_BELLINGHAM_VOLLEY"
+      ],
+      "image": "assets/backgrounds/real-madrid-5-1-psv-mourinho-s-halftime/scene-06-1.jpg"
+    },
+    {
+      "color": "#0D47A1",
+      "duration": 5,
+      "text": "64': Mbappé 3-1 | Scores in ALL 5 UCL Games! 🔥",
+      "transform": {
+        "fade_in": 0.3,
+        "fade_out": 0.3,
+        "text_wrap_width": 35,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        }
+      },
+      "source_video_urls": [
+        "https://www.youtube.com/shorts/VIDEO_ID_MBAPPE_FIRST",
+        "https://www.instagram.com/reel/REEL_ID_MBAPPE_FIRST"
+      ],
+      "image": "assets/backgrounds/real-madrid-5-1-psv-mourinho-s-halftime/scene-07-1.jpg"
+    },
+    {
+      "color": "#4A148C",
+      "duration": 5,
+      "text": "84': Mbappé BRACE! Stepover Finish! ⚡",
+      "transform": {
+        "fade_in": 0.3,
+        "fade_out": 0.3,
+        "text_wrap_width": 35,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        }
+      },
+      "source_video_urls": [
+        "https://www.youtube.com/shorts/VIDEO_ID_MBAPPE_SECOND",
+        "https://www.instagram.com/reel/REEL_ID_MBAPPE_SECOND"
+      ],
+      "image": "assets/backgrounds/real-madrid-5-1-psv-mourinho-s-halftime/scene-08-1.jpg"
+    },
+    {
+      "color": "#E65100",
+      "duration": 5,
+      "text": "87': Vinícius Júnior 5-1 (Bellingham Assist) 🎯",
+      "transform": {
+        "fade_in": 0.3,
+        "fade_out": 0.3,
+        "text_wrap_width": 35,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        }
+      },
+      "source_video_urls": [
+        "https://www.youtube.com/shorts/VIDEO_ID_VINICIUS_GOAL",
+        "https://www.instagram.com/reel/REEL_ID_VINICIUS_GOAL"
+      ],
+      "image": "assets/backgrounds/real-madrid-5-1-psv-mourinho-s-halftime/scene-09-1.webp"
+    },
+    {
+      "color": "#BF360C",
+      "duration": 5,
+      "text": "Perfect 5/5 UCL | Top of Table | 10 Straight Wins 👑",
+      "transform": {
+        "fade_in": 0.3,
+        "fade_out": 0.3,
+        "text_wrap_width": 35,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        }
+      },
+      "source_video_urls": [
+        "https://www.youtube.com/shorts/VIDEO_ID_STANDINGS",
+        "https://www.instagram.com/reel/REEL_ID_STANDINGS"
+      ],
+      "image": "assets/backgrounds/real-madrid-5-1-psv-mourinho-s-halftime/scene-10-1.webp"
+    },
+    {
+      "color": "#BF360C",
+      "duration": 5,
+      "text": "Bellingham Volley vs Mbappé Brace? Comment! 👇",
+      "transform": {
+        "fade_in": 0.3,
+        "fade_out": 0.3,
+        "text_wrap_width": 35,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        }
+      },
+      "source_video_urls": [
+        "https://www.youtube.com/shorts/VIDEO_ID_CTA",
+        "https://www.instagram.com/reel/REEL_ID_CTA"
+      ],
+      "image": "assets/backgrounds/real-madrid-5-1-psv-mourinho-s-halftime/scene-11-1.webp"
+    }
+  ],
+  "photos_directory": "assets/backgrounds/selected-topic/",
+  "output": "output/real-madrid-vs-psv-2026.mp4",
+  "research": {
+    "generated_at": "2026-11-25T14:37:39Z",
+    "mode": "websearch + cross-check",
+    "sources": [
+      "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-madrid-psv-j5-champions-league-24-11-2026",
+      "https://www.uefa.com/uefachampionsleague/news/02ab-222684fc8e44-2b1a32c90a7a-1000--champions-league-highlights-and-round-up-real-madrid-sta",
+      "https://nltimes.nl/2026/11/24/psv-collapse-halftime-real-madrid-score-five-champions-league-rout",
+      "https://www.flashscore.com/news/soccer-champions-league-real-madrid-psv-report-2026-11-24/naR4hIi4/",
+      "https://africa.espn.com/football/report/_/gameId/401915298",
+      "https://tribuna.com/en/news/2026-11-24-real-madrid-climb-to-the-top-of-champions-league-standings-after-psv-win/",
+      "https://www.france24.com/en/sport/20261124-champions-league-real-madrid-thrash-psv-5-1-in-comeback-win-as-manchester-city-held-by-napoli",
+      "https://videohighlights.net/match/2594628/real-madrid-vs-psv-eindhoven-2594628",
+      "https://www.youtube.com/watch?v=5Shedey5Z0I"
+    ],
+    "brief": "plans/research-brief.json",
+    "markdown": "plans/research-brief.md",
+    "warnings": []
+  },
+  "youtube_title": "0-1 to 5-1! Mourinho's Triple Sub SHOCKS PSV #Shorts",
+  "youtube_description": "Real Madrid INCREDIBLE comeback! Bellingham wonder goal, Mbappé brace, Vinícius finishes it. 5 goals in 37 mins! ⚽\n\n#Shorts #RealMadrid #PSV #ChampionsLeague #Bellingham #Mbappé #Mourinho",
+  "hashtags": [
+    "#RealMadrid",
+    "#PSV",
+    "#ChampionsLeague",
+    "#Bellingham",
+    "#Mbappé",
+    "#Mourinho",
+    "#Shorts",
+    "#Reels"
+  ],
+  "instagram_caption": "Mourinho's halftime masterclass! 🤯 0-1 down → 5-1 up in 37 minutes. Bellingham's outside-foot volley is GOAL OF THE SEASON! Mbappé scores in ALL 5 UCL games. Galácticos 2.0 are BACK! ⚽👑\n\n#reels #realmadrid #psv #ucl #championsleague #bellingham #mbappe #vinicius #mourinho #comeback #goaloftheseason #football #soccer #madrid #bernabeu #viral",
+  "instagram_hashtags": [
+    "#reels",
+    "#realmadrid",
+    "#psv",
+    "#ucl",
+    "#championsleague",
+    "#bellingham",
+    "#mbappe",
+    "#vinicius",
+    "#mourinho",
+    "#comeback",
+    "#goaloftheseason",
+    "#football",
+    "#soccer",
+    "#madrid",
+    "#bernabeu",
+    "#viral"
+  ],
+  "video_keywords": [
+    "0-1 to 5-1! MOURINHO MASTERCLASS! 🤯",
+    "UCL Matchday 5 | Bernabéu | Nov 24, 2026",
+    "HT: PSV 1-0 (Perišić Pen) | Madrid 0 Shots on Targ"
+  ]
+}

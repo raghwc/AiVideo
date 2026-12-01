@@ -1,0 +1,34 @@
+# Core dependencies
+torch==2.2.2
+torchvision==0.17.2
+torchaudio==2.2.2
+
+# Voice cloning - Coqui TTS with XTTS v2
+TTS==0.22.0
+
+# Audio processing
+librosa
+soundfile
+pydub
+
+# Video processing
+opencv-contrib-python
+ffmpeg-python
+# System dependency: ffmpeg (brew install ffmpeg / apt install ffmpeg)
+
+# Utilities
+streamlit
+numpy
+tqdm
+numba
+requests
+yt-dlp
+huggingface-hub
+accelerate
+transformers>=4.36.0
+safetensors
+
+# For EchoMimic_v3
+einops
+omegaconf
+hydra-core

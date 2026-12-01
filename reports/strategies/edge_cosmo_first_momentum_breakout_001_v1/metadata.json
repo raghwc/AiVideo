@@ -1,0 +1,14 @@
+{
+  "interface_version": "edge-finder-candidate/v1",
+  "candidate_id": "edge_cosmo_first_momentum_breakout_001_v1",
+  "generated_at_utc": "2026-11-02T17:54:23Z",
+  "generator": {
+    "name": "trade-hypothesis-ideator",
+    "version": "0.1.0"
+  },
+  "research_context": {
+    "hypothesis_id": "cosmo_first_momentum_breakout_001",
+    "entry_family": "gap_up_continuation",
+    "thesis": "Cosmo First (COSMOFIRST.NS) is exhibiting multi-month trend structure consistent with a momentum regime, so a breakout continuation would support a trend-following long entry."
+  }
+}

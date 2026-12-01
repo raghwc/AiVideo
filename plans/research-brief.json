@@ -1,0 +1,80 @@
+{
+  "topic": "Real Madrid vs PSV Eindhoven - Champions League Matchday 5",
+  "date": "2026-11-25",
+  "summary": "Real Madrid 5-1 PSV Eindhoven at Bernabéu (Nov 24, 2026). Incredible comeback from 0-1 down at halftime. Mourinho's triple halftime sub (Bellingham, Huijsen, Konaté) sparked 5 goals in 37 minutes. Bellingham wonder goal (outside-foot volley), Mbappé brace (scored in ALL 5 UCL games), Vinícius finishes 5-1. Real Madrid perfect 5/5 UCL wins, top of league phase.",
+  "match": {
+    "competition": "UEFA Champions League 2026/27",
+    "matchday": 5,
+    "date": "2026-11-24",
+    "venue": "Santiago Bernabéu, Madrid",
+    "kickoff": "21:00 CET (20:00 UTC)",
+    "referee": "Espen Eskås (Norway)",
+    "attendance": "83,186",
+    "result": "Real Madrid 5-1 PSV Eindhoven",
+    "halftime_score": "Real Madrid 0-1 PSV Eindhoven",
+    "scorers": [
+      {"minute": 32, "player": "Ivan Perišić", "team": "PSV", "type": "Penalty", "assist": null},
+      {"minute": 50, "player": "Federico Valverde", "team": "Real Madrid", "type": "Close range", "assist": "Arda Güler (backheel)"},
+      {"minute": 60, "player": "Jude Bellingham", "team": "Real Madrid", "type": "Wonder goal - Outside foot volley", "assist": null},
+      {"minute": 64, "player": "Kylian Mbappé", "team": "Real Madrid", "type": "Inside box", "assist": "Arda Güler"},
+      {"minute": 84, "player": "Kylian Mbappé", "team": "Real Madrid", "type": "Stepover finish", "assist": "Brahim Díaz"},
+      {"minute": 87, "player": "Vinícius Júnior", "team": "Real Madrid", "type": "1v1 finish", "assist": "Jude Bellingham"}
+    ],
+    "key_moments": [
+      "5' Van Bommel misses 1v1 vs Courtois",
+      "11' Vinícius hits crossbar",
+      "30' VAR: Tchouaméni foul on Mijnans → Penalty",
+      "32' Perišić converts penalty (0-1)",
+      "46' Triple sub: Bellingham, Huijsen, Konaté ON",
+      "50' Valverde equalizer (Güler backheel)",
+      "60' Bellingham wonder goal (outside-foot volley)",
+      "64' Mbappé 3-1 (Güler assist)",
+      "84' Mbappé brace (Brahim assist)",
+      "87' Vinícius 5-1 (Bellingham assist)"
+    ]
+  },
+  "team_stats": {
+    "possession": "Real Madrid 61% - 38% PSV",
+    "shots": "Real Madrid 24 - 10 PSV (On target: 9 - 1)",
+    "passes": "Real Madrid 632 (88%) - 388 (83%) PSV",
+    "corners": "Real Madrid 4 - 1 PSV",
+    "fouls": "Real Madrid 6 - 11 PSV"
+  },
+  "standings_impact": {
+    "real_madrid": {"position": 1, "points": 15, "record": "W5 D0 L0", "gd": "+10", "gf": 18, "ga": 8},
+    "psv": {"position": 28, "points": 4, "record": "W1 D1 L3", "gd": "-5", "gf": 4, "ga": 9}
+  },
+  "player_of_match": "Kylian Mbappé (Real Madrid) - 2 goals, constant threat",
+  "notable_achievements": [
+    "Real Madrid: Perfect 5/5 UCL wins (15 pts, top of league phase)",
+    "Real Madrid: 10 straight wins all competitions, 9-0 at Bernabéu 2026/27",
+    "Mbappé: Scored in ALL 5 UCL games this season, 76 career UCL goals",
+    "Bellingham: Wonder goal (outside-foot volley), 'I didn't know what I did'",
+    "Bellingham started on bench, brought at HT, scored winner 14 mins later",
+    "Arda Güler: 2 assists in 14 minutes (Valverde, Mbappé)",
+    "PSV: First time conceding 5 in European competition",
+    "Madrid: First team with 0 shots on target in first half under Mourinho"
+  ],
+  "tactical_analysis": {
+    "mourinho_changes": "Triple halftime sub: Bellingham for Tchouaméni, Huijsen for Militão, Konaté for Rüdiger. Shifted to more attacking shape, Bellingham pushed higher.",
+    "guler_impact": "Came on at HT, backheel assist for Valverde (50'), through ball for Mbappé (64'). 2 assists in 14 minutes.",
+    "psv_collapse": "Led 1-0 at HT, conceded 5 in second half. Perišić subbed at HT, lost defensive structure. Kovár made several saves but overwhelmed."
+  },
+  "quotes": [
+    "Bellingham: 'I didn't know what I did' (post-match on wonder goal)",
+    "Valverde: 'Jude changed the game' (post-match)",
+    "Mourinho: 'I was wrong' (admitted underestimating PSV initially)",
+    "Courtois: 'Mourinho changed our mindset with one footage at halftime'"
+  ],
+  "sources": [
+    "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-madrid-psv-j5-champions-league-24-11-2026",
+    "https://www.uefa.com/uefachampionsleague/news/02ab-222684fc8e44-2b1a32c90a7a-1000--champions-league-highlights-and-round-up-real-madrid-sta",
+    "https://nltimes.nl/2026/11/24/psv-collapse-halftime-real-madrid-score-five-champions-league-rout",
+    "https://www.flashscore.com/news/soccer-champions-league-real-madrid-psv-report-2026-11-24/naR4hIi4/",
+    "https://africa.espn.com/football/report/_/gameId/401915298",
+    "https://tribuna.com/en/news/2026-11-24-real-madrid-climb-to-the-top-of-champions-league-standings-after-psv-win/",
+    "https://www.france24.com/en/sport/20261124-champions-league-real-madrid-thrash-psv-5-1-in-comeback-win-as-manchester-city-held-by-napoli",
+    "https://videohighlights.net/match/2594628/real-madrid-vs-psv-eindhoven-2594628",
+    "https://www.youtube.com/watch?v=5Shedey5Z0I"
+  ]
+}

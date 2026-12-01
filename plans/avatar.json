@@ -1,0 +1,18 @@
+{
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "scenes": [
+    {
+      "video": "output/avatar.mov",
+      "duration": 5.45,
+      "text": "MY AVATAR DEMO",
+      "transform": {
+        "zoom": 1.05,
+        "fade_in": 0.5,
+        "fade_out": 0.5
+      }
+    }
+  ],
+  "output": "output/avatar-rendered.mp4"
+}

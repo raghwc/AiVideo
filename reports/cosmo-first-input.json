@@ -1,0 +1,47 @@
+{
+  "objective": {
+    "goal": "Evaluate whether a trend-following momentum hypothesis on Cosmo First (COSMOFIRST.NS) produces risk-adjusted alpha over a 6-12 month horizon.",
+    "focus_area": "momentum breakout entry timing on the Indian BOPP/packaging cyclical leader",
+    "horizon": "6-12 months"
+  },
+  "strategy_context": {
+    "strategy_name": "cosmo_first_momentum_trend",
+    "summary": "Long-biased trend-following allocation on Cosmo First (COSMOFIRST.NS), formerly Cosmo Films Limited, exploiting demand-driven momentum in the Indian flexible packaging / BOPP film supply chain.",
+    "known_pain_points": [
+      "Single-name cyclical risk without an in-sleeve pair hedge.",
+      "Fundamental drivers (raw material costs, converter order books) may lag price action."
+    ]
+  },
+  "constraints": {
+    "execution_constraints": [
+      "Trades only during regular trading hours.",
+      "At most one position per hypothesis at a time."
+    ],
+    "risk_constraints": [
+      "Max 1% risk per trade.",
+      "Max 10% single-position size."
+    ],
+    "data_constraints": [
+      "Daily OHLCV data only; no intraday assumptions beyond the feature set."
+    ]
+  },
+  "market_context": {
+    "summary": "Indian equity market with a domestic cyclical tape; Cosmo First manufactures bi-axially oriented polypropylene (BOPP) films for packaging, tying it to FMCG/packaging capex cycles.",
+    "regime_tags": ["indian_equities", "cyclical_value"],
+    "observations": [
+      "BOPP is a bottleneck packaging input; order momentum can precede earnings inflections.",
+      "Export revenue via global converters provides some diversification."
+    ]
+  },
+  "performance_summary": null,
+  "trade_log_summary": null,
+  "feature_inventory": [
+    "momentum_6m",
+    "momentum_1y",
+    "rsi_14",
+    "eps_revision"
+  ],
+  "journal_snippets": [],
+  "qualitative_notes": [],
+  "artifacts": []
+}

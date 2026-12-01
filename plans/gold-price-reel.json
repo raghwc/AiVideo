@@ -1,0 +1,280 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "language": "en",
+  "voice_engine": "clone",
+  "voice_sample": "output/myvoice.wav",
+  "voice_language": "en",
+  "voice_output": "output/reels/gold-price-voice.wav",
+  "topic": {
+    "title": "Gold Price Today & 2027 Forecast",
+    "description": "Spot gold near $3,515/oz (Nov 2026), down sharply from January's record. Why it's falling, why central banks are still buying, and what banks forecast for 2027-2028.",
+    "published_at": "2026-11-22",
+    "url": "https://goldprice.com/",
+    "channel": "GoldPrice.com / Kitco / Reuters"
+  },
+  "content_brief": {
+    "Topic": "Gold Price Today and Future Prediction",
+    "Main points": [
+      "Gold is ~$3,515/oz, down ~12% in a month and ~33% below January's record",
+      "Fed hawkish rate hikes and a strong dollar are weighing on gold",
+      "Central banks bought 321 tonnes in Q3 2026 (+42% YoY), a structural floor",
+      "Most banks forecast higher gold in 2027: Goldman $4,800, UBS $5,400, Reuters $4,650"
+    ],
+    "Important facts": [
+      "Spot gold ~$3,515-3,540/oz on Nov 21-22, 2026",
+      "Fed raised rates in Sept 2026; more hikes expected Dec 2026 and Mar 2027",
+      "Goldman Sachs end-2027 target $4,800; UBS $5,400 by Sep 2027",
+      "World Bank 2027 average $4,250; 2028 $4,000"
+    ],
+    "Opinion or message": "Short-term volatility, long-term structural support from central banks. Not financial advice.",
+    "Video duration": "75 seconds",
+    "Tone": "punchy, informative",
+    "Ending question": "So, would you buy gold on this dip?"
+  },
+  "youtube_title": "Gold Crashes to 14-Month Low — Buy or Wait? #Shorts",
+  "youtube_description": "Gold is near $3,515/oz, down 12% in a month. Should you buy the dip?\nHere's what Goldman, UBS and Reuters forecast for 2027.\n#Shorts #Gold #Investing #Finance #GoldPrice",
+  "hashtags": [
+    "#Gold",
+    "#Shorts",
+    "#Investing",
+    "#Finance",
+    "#GoldPrice",
+    "#StockMarket",
+    "#Reels",
+    "#Trending"
+  ],
+  "instagram_caption": "Gold at $3,515 — buy the dip or wait? 👀\nMost banks see $4,650+ in 2027. Not financial advice.",
+  "instagram_hashtags": [
+    "#reels",
+    "#gold",
+    "#investing",
+    "#finance",
+    "#goldprice",
+    "#stockmarket",
+    "#trading",
+    "#trending",
+    "#reelsinstagram",
+    "#money",
+    "#goldrate",
+    "#investment"
+  ],
+  "scenes": [
+    {
+      "image_query": "gold bars bullion crash chart",
+      "color": "#0f172a",
+      "duration": 10.0,
+      "text": "Gold crashes to a 14-month low! Buy, hold, or sell?",
+      "transform": {
+        "text_position": "center",
+        "text_size": 48,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12
+        },
+        "fade_in": 0.4,
+        "fade_out": 0.4,
+        "blur_background": true,
+        "fit": "cover",
+        "text_wrap_width": 32,
+        "rotate_images": true,
+        "image_interval": 3.0
+      },
+      "video": "assets/videos/gold-price-today-2027-forecast/scene-01.mp4"
+    },
+    {
+      "image_query": "gold price chart falling down",
+      "color": "#111827",
+      "duration": 12.0,
+      "text": "Now ~$3,515/oz - down 12% in a month",
+      "transform": {
+        "text_position": "lower_third",
+        "text_size": 52,
+        "fade_in": 0.4,
+        "fade_out": 0.4,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        },
+        "fit": "cover",
+        "text_wrap_width": 34,
+        "rotate_images": true,
+        "image_interval": 3.0
+      },
+      "video": "assets/videos/gold-price-today-2027-forecast/scene-02.mp4"
+    },
+    {
+      "image_query": "federal reserve dollar banknotes",
+      "color": "#0b1220",
+      "duration": 12.0,
+      "text": "Fed hiked rates -> strong dollar, high yields",
+      "transform": {
+        "text_position": "lower_third",
+        "text_size": 52,
+        "fade_in": 0.4,
+        "fade_out": 0.4,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        },
+        "fit": "cover",
+        "text_wrap_width": 34,
+        "rotate_images": true,
+        "image_interval": 3.0
+      },
+      "video": "assets/videos/gold-price-today-2027-forecast/scene-03.mp4"
+    },
+    {
+      "image_query": "central bank gold reserves vault",
+      "color": "#111827",
+      "duration": 12.0,
+      "text": "Central banks bought 321 tonnes in Q3 2026 (+42%)",
+      "transform": {
+        "text_position": "lower_third",
+        "text_size": 50,
+        "fade_in": 0.4,
+        "fade_out": 0.4,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        },
+        "fit": "cover",
+        "text_wrap_width": 34,
+        "rotate_images": true,
+        "image_interval": 3.0
+      },
+      "video": "assets/videos/gold-price-today-2027-forecast/scene-04.mp4"
+    },
+    {
+      "image_query": "gold price forecast graph arrow up",
+      "color": "#0f172a",
+      "duration": 14.0,
+      "text": "2027: Goldman $4,800 - UBS $5,400 - Reuters $4,650",
+      "transform": {
+        "text_position": "center",
+        "text_size": 50,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12
+        },
+        "fade_in": 0.4,
+        "fade_out": 0.4,
+        "blur_background": true,
+        "fit": "cover",
+        "text_wrap_width": 32,
+        "rotate_images": true,
+        "image_interval": 3.0
+      },
+      "video": "assets/videos/gold-price-today-2027-forecast/scene-05.mp4"
+    },
+    {
+      "image_query": "gold coins investment decision",
+      "color": "#111827",
+      "duration": 12.0,
+      "text": "Short-term volatile, long-term higher. Not financial advice.",
+      "transform": {
+        "text_position": "center",
+        "text_size": 48,
+        "fade_in": 0.4,
+        "fade_out": 0.4,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        },
+        "fit": "cover",
+        "text_wrap_width": 36,
+        "rotate_images": true,
+        "image_interval": 3.0
+      },
+      "video": "assets/videos/gold-price-today-2027-forecast/scene-06.mp4"
+    },
+    {
+      "image_query": "subscribe follow social media gold",
+      "color": "#0b1220",
+      "duration": 8.0,
+      "text": "Follow for more gold & market updates!",
+      "transform": {
+        "text_position": "center",
+        "text_size": 52,
+        "fade_in": 0.4,
+        "fade_out": 0.4,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        },
+        "fit": "cover",
+        "text_wrap_width": 32,
+        "rotate_images": true,
+        "image_interval": 3.0
+      },
+      "video": "assets/videos/gold-price-today-2027-forecast/scene-07.mp4"
+    }
+  ],
+  "voice_text": "Gold just crashed to a 14-month low, near three thousand five hundred dollars an ounce. Should you buy, hold, or sell? Here's what the experts say. First, where we are. Gold is around three thousand five hundred and fifteen dollars, down about twelve percent in a month, and roughly a third below January's record near fifty three hundred dollars. Why the drop? The Federal Reserve turned hawkish, raising rates in September twenty twenty-six, which boosted the dollar and bond yields. Gold pays no interest, so higher rates hurt it. But here's the twist. Central banks are still buying aggressively, about three hundred twenty one tonnes in the third quarter alone, up forty two percent from last year. That's a strong floor under prices. So where is gold headed? Goldman Sachs sees forty eight hundred dollars by the end of twenty twenty-seven. Reuters analysts expect around forty six fifty on average. UBS targets fifty four hundred by September. The World Bank is more cautious at forty two fifty. And Morgan Stanley calls gold its top pick for twenty twenty-seven. Bottom line: short term, expect volatility. Long term, most banks see higher prices. This is not financial advice. Follow for more gold and market updates.",
+  "output": "output/reels/gold-price-reel.mp4",
+  "transitions": [
+    {
+      "type": "fade",
+      "duration": 0.5
+    },
+    {
+      "type": "fade",
+      "duration": 0.5
+    },
+    {
+      "type": "slideleft",
+      "duration": 0.5
+    },
+    {
+      "type": "fade",
+      "duration": 0.5
+    },
+    {
+      "type": "slideup",
+      "duration": 0.5
+    },
+    {
+      "type": "fade",
+      "duration": 0.5
+    }
+  ],
+  "research": {
+    "generated_at": "2026-11-22T05:31:00Z",
+    "mode": "websearch + cross-check",
+    "sources": [
+      "https://goldprice.com/",
+      "https://coincodex.com/precious-metal/gold",
+      "https://www.kitco.com/news/article/2026-11-13/goldman-sachs-cuts-year-end-gold-price-target-4150oz-2027-target-4800oz",
+      "https://www.reuters.com/world/china/strong-dollar-high-yields-drag-gold-outlook-central-bank-demand-lends-support-2026-10-27",
+      "https://www.wisdomtree.com/us/insights/blog/gold-outlook-to-q3-2027-a-firmer-foundation-renewed-potential",
+      "https://goldsilver.com/industry-news/article/gold-silver-outlook-2027/",
+      "http://www.kitco.com/news/article/2026-11-19/gold-top-commodity-pick-2027-even-broader-commodities-likely-underperform"
+    ],
+    "warnings": []
+  },
+  "photos_directory": "assets/backgrounds/gold-price-today-2027-forecast",
+  "voice_speed": 1.25
+}

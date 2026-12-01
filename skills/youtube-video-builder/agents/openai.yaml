@@ -1,0 +1,4 @@
+interface:
+  display_name: YouTube Video Builder
+  short_description: Create Hindi trend videos with Ollama, TTS, and FFmpeg
+  default_prompt: Build a Hindi video from a selected YouTube trending topic using local Ollama research, narration, captions, and FFmpeg.

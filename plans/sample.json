@@ -1,0 +1,29 @@
+{
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "scenes": [
+    {
+      "color": "#172554",
+      "duration": 5,
+      "text": "Transformed scene",
+      "transform": {
+        "rotate": 90,
+        "zoom": 1.2,
+        "fade_in": 1,
+        "fade_out": 1
+      }
+    },
+    {
+      "color": "#0f766e",
+      "duration": 4,
+      "text": "Planned with JSON\nRendered with FFmpeg"
+    },
+    {
+      "color": "#7c2d12",
+      "duration": 3,
+      "text": "Ready to extend"
+    }
+  ],
+  "output": "output/sample-video.mp4"
+}

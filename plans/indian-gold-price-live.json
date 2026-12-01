@@ -1,0 +1,309 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "language": "en",
+  "voice_engine": "edge",
+  "voice": "en-IN-PrabhatNeural",
+  "voice_rate": "+0%",
+  "voice_output": "output/reels/indian-gold-price-voice.mp3",
+  "topic": {
+    "title": "Gold Silver Price Today India",
+    "description": "Latest Gold 24K ₹128,410, 22K ₹117,710, 18K ₹96,310, Silver ₹170,100, Copper ₹900.00, Crude $82.24",
+    "published_at": "2026-11-28",
+    "url": "https://www.goodreturns.in/gold-rate/",
+    "channel": "GoodReturns / IBJA / MCX"
+  },
+  "content_brief": {
+    "Topic": "Indian Gold & Commodity Prices Today",
+    "Main points": [
+      "Gold 24K: ₹128,410 per 10g",
+      "Gold 22K: ₹117,710 per 10g",
+      "Gold 18K: ₹96,310 per 10g",
+      "Silver: ₹170,100 per kg",
+      "Copper (MCX): ₹900.00 per kg",
+      "Crude WTI: $82.24 per barrel"
+    ],
+    "Important facts": [
+      "Prices updated daily per IBJA rates",
+      "Gold prices include 3% GST + making charges",
+      "Silver includes GST",
+      "MCX Copper is futures price",
+      "Crude WTI is international benchmark"
+    ],
+    "Opinion or message": "Track daily for investment decisions. Not financial advice.",
+    "Video duration": "45 seconds",
+    "Tone": "informative, clean",
+    "Ending question": "Which metal are you watching? Comment!"
+  },
+  "youtube_title": "Gold 24K ₹128,410 | Silver ₹170,100 | Today's Rates #Shorts",
+  "youtube_description": "Today's Gold & Silver Prices in India:\nGold 24K: ₹128,410/10g\nGold 22K: ₹117,710/10g\nGold 18K: ₹96,310/10g\nSilver: ₹170,100/kg\nCopper: ₹900.00/kg\nCrude: $82.24/bbl\n\n#Shorts #GoldPrice #SilverPrice #India #Commodity",
+  "hashtags": [
+    "#GoldPrice",
+    "#SilverPrice",
+    "#India",
+    "#Shorts",
+    "#Commodity",
+    "#Investing",
+    "#MCX",
+    "#IBJA"
+  ],
+  "instagram_caption": "Today's Gold & Commodity Rates 📊\n\nGold 24K: ₹128,410/10g\nGold 22K: ₹117,710/10g\nGold 18K: ₹96,310/10g\nSilver: ₹170,100/kg\nCopper: ₹900.00/kg\nCrude: $82.24/bbl\n\n#reels #goldprice #silverprice #india #commodity #investing #mcx #ibja #trending",
+  "instagram_hashtags": [
+    "#reels",
+    "#goldprice",
+    "#silverprice",
+    "#india",
+    "#commodity",
+    "#investing",
+    "#mcx",
+    "#ibja",
+    "#trending",
+    "#goldrate",
+    "#silverrate"
+  ],
+  "scenes": [
+    {
+      "color": "#0d1117",
+      "text": "GOLD & COMMODITY PRICES TODAY",
+      "voice_text": "Today's gold and commodity prices in India.",
+      "transform": {
+        "text_position": "center",
+        "text_size": 56,
+        "text_color": "#ffd700",
+        "fade_in": 0.5,
+        "fade_out": 0.5,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.08
+        },
+        "blur_background": true,
+        "fit": "cover",
+        "text_wrap_width": 28,
+        "text_shadow": true,
+        "text_bg_opacity": 0.6
+      },
+      "image": "assets/backgrounds/indian-gold-price-today/scene-01-1.png"
+    },
+    {
+      "color": "#1a1a2e",
+      "text": "24K Gold: ₹128,410 / 10g",
+      "voice_text": "Gold 24 Karat at one lakh twenty eight thousand four hundred ten rupees per ten grams.",
+      "transform": {
+        "text_position": "center",
+        "text_size": 64,
+        "text_color": "#ffd700",
+        "fade_in": 0.4,
+        "fade_out": 0.4,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        },
+        "fit": "cover",
+        "text_wrap_width": 28,
+        "text_shadow": true,
+        "text_bg_opacity": 0.5
+      },
+      "image": "assets/backgrounds/indian-gold-price-today/scene-02-1.webp"
+    },
+    {
+      "color": "#0d1117",
+      "text": "22K Gold: ₹117,710 / 10g",
+      "voice_text": "Gold 22 Karat at one lakh seventeen thousand seven hundred ten rupees.",
+      "transform": {
+        "text_position": "center",
+        "text_size": 64,
+        "text_color": "#e8c547",
+        "fade_in": 0.4,
+        "fade_out": 0.4,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        },
+        "fit": "cover",
+        "text_wrap_width": 28,
+        "text_shadow": true,
+        "text_bg_opacity": 0.5
+      },
+      "image": "assets/backgrounds/indian-gold-price-today/scene-03-1.jpg"
+    },
+    {
+      "color": "#1a1a2e",
+      "text": "18K Gold: ₹96,310 / 10g",
+      "voice_text": "Gold 18 Karat at ninety six thousand three hundred ten rupees.",
+      "transform": {
+        "text_position": "center",
+        "text_size": 64,
+        "text_color": "#daa520",
+        "fade_in": 0.4,
+        "fade_out": 0.4,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        },
+        "fit": "cover",
+        "text_wrap_width": 28,
+        "text_shadow": true,
+        "text_bg_opacity": 0.5
+      },
+      "image": "assets/backgrounds/indian-gold-price-today/scene-04-1.webp"
+    },
+    {
+      "color": "#0d1117",
+      "text": "Silver: ₹170,100 / 1kg",
+      "voice_text": "Silver at one lakh seventy thousand one hundred rupees per kilogram.",
+      "transform": {
+        "text_position": "center",
+        "text_size": 64,
+        "text_color": "#c0c0c0",
+        "fade_in": 0.4,
+        "fade_out": 0.4,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        },
+        "fit": "cover",
+        "text_wrap_width": 28,
+        "text_shadow": true,
+        "text_bg_opacity": 0.5
+      },
+      "image": "assets/backgrounds/indian-gold-price-today/scene-05-1.webp"
+    },
+    {
+      "color": "#1a1a2e",
+      "text": "Copper (MCX): ₹900.00 / 1kg",
+      "voice_text": "Copper on MCX at nine hundred rupees per kilogram.",
+      "transform": {
+        "text_position": "center",
+        "text_size": 70,
+        "text_color": "#ef7a0c",
+        "fade_in": 0.5,
+        "fade_out": 0.5,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        },
+        "fit": "cover",
+        "text_wrap_width": 28,
+        "text_shadow": true,
+        "text_bg_opacity": 0.3
+      },
+      "image": "assets/backgrounds/indian-gold-price-today/scene-06-1.jpg"
+    },
+    {
+      "color": "#0d1117",
+      "text": "Crude WTI: $82.24 / barrel",
+      "voice_text": "Crude WTI at 82.24 dollars per barrel.",
+      "transform": {
+        "text_position": "center",
+        "text_size": 60,
+        "text_color": "#1e90ff",
+        "fade_in": 0.4,
+        "fade_out": 0.4,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        },
+        "fit": "cover",
+        "text_wrap_width": 28,
+        "text_shadow": true,
+        "text_bg_opacity": 0.5
+      },
+      "image": "assets/backgrounds/indian-gold-price-today/scene-07-1.jpg"
+    },
+    {
+      "color": "#1a1a2e",
+      "text": "Track Daily - Not Financial Advice\nFollow for Updates!",
+      "voice_text": "Prices sourced from IBJA and MCX. Track daily for your investment decisions. This is not financial advice. Follow for daily updates!",
+      "transform": {
+        "text_position": "center",
+        "text_size": 60,
+        "text_color": "#00ff88",
+        "fade_in": 0.5,
+        "fade_out": 0.5,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.1,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        },
+        "fit": "cover",
+        "text_wrap_width": 32,
+        "text_shadow": true,
+        "text_bg_opacity": 0.6
+      },
+      "image": "assets/backgrounds/indian-gold-price-today/scene-08-1.webp"
+    }
+  ],
+  "sync_mode": "per_scene",
+  "show_subtitles": false,
+  "transitions": [
+    {
+      "type": "fade",
+      "duration": 0.5
+    },
+    {
+      "type": "slideleft",
+      "duration": 0.5
+    },
+    {
+      "type": "fade",
+      "duration": 0.5
+    },
+    {
+      "type": "slideup",
+      "duration": 0.5
+    },
+    {
+      "type": "fade",
+      "duration": 0.5
+    },
+    {
+      "type": "slideright",
+      "duration": 0.5
+    },
+    {
+      "type": "fade",
+      "duration": 0.5
+    }
+  ],
+  "photos_directory": "assets/backgrounds/indian-gold-price-today",
+  "voice_speed": 1.15,
+  "encoding_preset": "medium",
+  "crf": 20,
+  "color_grade": {
+    "contrast": 1.1,
+    "saturation": 1.15,
+    "brightness": 0.02,
+    "gamma": 1.0
+  },
+  "extend_last_scene": true,
+  "output": "output/reels/indian-gold-price-reel.mp4"
+}

@@ -1,0 +1,36 @@
+{
+  "generated_at_utc": "2026-11-02T17:49:38Z",
+  "objective": {
+    "goal": "Evaluate whether a trend-following momentum hypothesis on Cosmo First (COSMOFIRST.NS) produces risk-adjusted alpha over a 6-12 month horizon.",
+    "focus_area": "momentum breakout entry timing on the Indian BOPP/packaging cyclical leader",
+    "horizon": "6-12 months"
+  },
+  "evidence_summary": {
+    "primary_issues": [
+      "Single-name cyclical risk without an in-sleeve pair hedge.",
+      "Fundamental drivers (raw material costs, converter order books) may lag price action."
+    ],
+    "regime_characteristics": [
+      "indian_equities",
+      "cyclical_value",
+      "BOPP is a bottleneck packaging input; order momentum can precede earnings inflections.",
+      "Export revenue via global converters provides some diversification."
+    ],
+    "winning_patterns": [],
+    "losing_patterns": [],
+    "available_features": [
+      "momentum_6m",
+      "momentum_1y",
+      "rsi_14",
+      "eps_revision"
+    ],
+    "rejected_directions": [],
+    "execution_constraints": [
+      "Trades only during regular trading hours.",
+      "At most one position per hypothesis at a time.",
+      "Max 1% risk per trade.",
+      "Max 10% single-position size."
+    ]
+  },
+  "prompt_ready_text": "## Primary issues\n- Single-name cyclical risk without an in-sleeve pair hedge.\n- Fundamental drivers (raw material costs, converter order books) may lag price action.\n\n## Regime characteristics\n- indian_equities\n- cyclical_value\n- BOPP is a bottleneck packaging input; order momentum can precede earnings inflections.\n- Export revenue via global converters provides some diversification.\n\n## Winning patterns\n- (none)\n\n## Losing patterns\n- (none)\n\n## Available features\n- momentum_6m\n- momentum_1y\n- rsi_14\n- eps_revision\n\n## Rejected directions\n- (none)\n\n## Execution constraints\n- Trades only during regular trading hours.\n- At most one position per hypothesis at a time.\n- Max 1% risk per trade.\n- Max 10% single-position size.\n"
+}

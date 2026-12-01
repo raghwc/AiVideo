@@ -1,0 +1,36 @@
+{
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "scenes": [
+    {
+      "color": "#111827",
+      "duration": 2,
+      "text": "SYNTHETIC AVATAR DEMO",
+      "transform": {
+        "fade_in": 1,
+        "zoom": 1.05
+      }
+    },
+    {
+      "color": "#1d4ed8",
+      "duration": 5,
+      "text": "Hello! This is a sample presenter video.\nReplace this scene with your avatar video.",
+      "transform": {
+        "zoom": 1.08,
+        "fade_in": 0.5,
+        "fade_out": 0.5
+      }
+    },
+    {
+      "color": "#047857",
+      "duration": 3,
+      "text": "Your face + voice + script",
+      "transform": {
+        "rotate": -2,
+        "fade_out": 1
+      }
+    }
+  ],
+  "output": "output/synthetic-avatar-demo.mp4"
+}

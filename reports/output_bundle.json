@@ -1,0 +1,108 @@
+{
+  "generated_at_utc": "2026-11-02T17:54:23Z",
+  "summary": "Top hypothesis: cosmo_first_momentum_breakout_001 (Momentum breakout continuation in Cosmo First (COSMOFIRST.NS)) with priority score 2.5.",
+  "state_assessment": "Ranked hypotheses validated against guardrails.",
+  "hypotheses": [
+    {
+      "hypothesis_id": "cosmo_first_momentum_breakout_001",
+      "title": "Momentum breakout continuation in Cosmo First (COSMOFIRST.NS)",
+      "thesis": "Cosmo First (COSMOFIRST.NS) is exhibiting multi-month trend structure consistent with a momentum regime, so a breakout continuation would support a trend-following long entry.",
+      "problem_target": "COSMOFIRST.NS trend persistence and entry timing",
+      "mechanism": "Enter long when price closes above a 6-month pivot high with volume expansion; manage the position with a stop below the pivot.",
+      "evidence_basis": [
+        "Multi-month trend structure in COSMOFIRST.NS",
+        "Volume expansion on the prevailing uptrend",
+        "BOPP packaging demand cycle tailwinds"
+      ],
+      "proposed_rule_changes": "Long entry on close above 6-month high with volume above 1.5x the 20-day average; stop below the 6-month low.",
+      "expected_impact": "Positive expectancy if momentum persistence holds; risk capped by stop-loss placement.",
+      "key_risks": "Single-name cyclical risk and potential lag between fundamental drivers and price action.",
+      "kill_criteria": [
+        "Breakdown below the 6-month low within 2 weeks of entry",
+        "Momentum percentile decays below the chosen threshold"
+      ],
+      "minimum_viable_experiment": {
+        "goal": "Validate momentum breakout persistence on COSMOFIRST.NS over the next 60 days",
+        "setup": "6-month pivot breakout with volume filter",
+        "metrics": "Win rate and average risk-reward of breakout entries",
+        "sample_size": 10,
+        "duration": "60 days"
+      },
+      "score_components": {
+        "evidence_strength": 2,
+        "mechanism_clarity": 3,
+        "feasibility": 3,
+        "expected_payoff": 2,
+        "novelty": 2,
+        "test_efficiency": 3
+      },
+      "priority_score": 2.5,
+      "recommendation": "pursue",
+      "rationale": "Trend-following frameworks aim for positive expectancy in trending regimes; the BOPP packaging exposure provides a fundamental growth narrative.",
+      "confidence": 0.5,
+      "assumptions": "Momentum persistence holds and risk constraints are respected.",
+      "dependencies": "Market data for COSMOFIRST.NS and execution venue access."
+    },
+    {
+      "hypothesis_id": "cosmo_first_bopp_demand_002",
+      "title": "BOPP order momentum precedes earnings inflections for Cosmo First",
+      "thesis": "Order momentum in BOPP (flexible packaging) may lead earnings inflections for Cosmo First, supporting a pre-earnings long bias.",
+      "problem_target": "COSMOFIRST.NS earnings timing and demand inflection",
+      "mechanism": "Monitor BOPP order data against quarterly earnings inflections; enter long prior to confirmed inflection and exit at earnings gap disappointment.",
+      "evidence_basis": [
+        "BOPP bottleneck dynamics",
+        "Earnings announcement calendar"
+      ],
+      "proposed_rule_changes": "Long prior to earnings when BOPP order momentum inflects positive; exit on earnings gap disappointment.",
+      "expected_impact": "Asymmetric risk-reward from pre-earnings entry versus post-earnings confirmation.",
+      "key_risks": "Data availability and estimation error in order data.",
+      "kill_criteria": [
+        "Earnings inflections fail to materialize",
+        "Post-earnings drift remains negative"
+      ],
+      "minimum_vsiere_experiment": null,
+      "minimum_viable_experiment": {
+        "goal": "Test BOPP-order-driven pre-earnings long hypothesis on Cosmo First",
+        "setup": "BOPP order inflection versus earnings dates",
+        "metrics": "Win rate of pre-earnings long entries",
+        "sample_size": 8,
+        "duration": "120 days"
+      },
+      "score_components": {
+        "evidence_strength": 2,
+        "mechanism_clarity": 2,
+        "feasibility": 2,
+        "expected_payoff": 3,
+        "novelty": 2,
+        "test_efficiency": 2
+      },
+      "priority_score": 2.15,
+      "recommendation": "park",
+      "rationale": "Premise is plausible but data requirements are heavy; parked pending access to BOPP order data.",
+      "confidence": 0.4,
+      "assumptions": "BOPP order data becomes available and earnings inflections exist.",
+      "dependencies": "BOPP order data source and earnings calendar feed."
+    }
+  ],
+  "selected_next_actions": [
+    "Run MVE: Validate momentum breakout persistence on COSMOFIRST.NS over the next 60 days"
+  ],
+  "warnings": [],
+  "logging_payload": {
+    "objective": "Evaluate whether a trend-following momentum hypothesis on Cosmo First (COSMOFIRST.NS) produces risk-adjusted alpha over a 6-12 month horizon.",
+    "sources_used": [
+      "strategy_context",
+      "constraints",
+      "market_context",
+      "feature_inventory"
+    ],
+    "hypothesis_ids": [
+      "cosmo_first_momentum_breakout_001",
+      "cosmo_first_bopp_demand_002"
+    ],
+    "selected_next_actions": [
+      "Run MVE: Validate momentum breakout persistence on COSMOFIRST.NS over the next 60 days"
+    ],
+    "warnings": []
+  }
+}

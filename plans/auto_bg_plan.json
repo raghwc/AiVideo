@@ -1,0 +1,72 @@
+{
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "scenes": [
+    {
+      "image": "assets/backgrounds/auto/bg_machine_0.jpg",
+      "duration": 5.0,
+      "text": "Scene 1",
+      "transform": {
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.15
+        },
+        "fade_in": 0.5,
+        "fade_out": 0.5
+      }
+    },
+    {
+      "video": "output/avatar_1280x720.mp4",
+      "duration": 5.0,
+      "text": "",
+      "transform": {
+        "zoom": 1.0,
+        "fade_in": 0.5,
+        "fade_out": 0.5,
+        "blur_background": true
+      }
+    },
+    {
+      "image": "assets/backgrounds/auto/bg_machine_1.jpg",
+      "duration": 5.0,
+      "text": "Scene 2",
+      "transform": {
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.15
+        },
+        "fade_in": 0.5,
+        "fade_out": 0.5
+      }
+    },
+    {
+      "video": "output/avatar_1280x720.mp4",
+      "duration": 5.0,
+      "text": "AI machine learning tutorial",
+      "transform": {
+        "zoom": 1.0,
+        "fade_in": 0.5,
+        "fade_out": 0.5,
+        "blur_background": true
+      }
+    }
+  ],
+  "output": "output/auto_bg_plan.mp4",
+  "transitions": [
+    {
+      "type": "fade",
+      "duration": 0.5
+    },
+    {
+      "type": "fade",
+      "duration": 0.5
+    },
+    {
+      "type": "fade",
+      "duration": 0.5
+    }
+  ]
+}

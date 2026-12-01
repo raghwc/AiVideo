@@ -1,0 +1,168 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "language": "hi",
+  "voice_engine": "clone",
+  "voice_sample": "output/myvoice.wav",
+  "voice_language": "hi",
+  "voice_output": "output/reels/reel-001-voice.wav",
+  "font_file": "/System/Library/Fonts/Supplemental/Devanagari Sangam MN.ttc",
+  "topic": {
+    "title": "Software Engineer Tips"
+  },
+  "scenes": [
+    {
+      "image_query": "software engineer coding desk setup",
+      "color": "#0f172a",
+      "duration": 10.0,
+      "text": "बेहतरीन Software Engineer कैसे बनें?",
+      "transform": {
+        "rotate_images": false,
+        "text_position": "center",
+        "text_size": 72,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12
+        },
+        "fade_in": 0.4,
+        "fade_out": 0.4,
+        "blur_background": true
+      },
+      "image": "assets/backgrounds/software-engineer-tips/scene-01-1.jpg"
+    },
+    {
+      "image_query": "programmer writing code laptop",
+      "color": "#111827",
+      "duration": 15.0,
+      "text": "Tip 1: रोज़ कोड लिखें",
+      "transform": {
+        "rotate_images": false,
+        "text_position": "lower_third",
+        "text_size": 64,
+        "fade_in": 0.4,
+        "fade_out": 0.4,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        }
+      },
+      "image": "assets/backgrounds/software-engineer-tips/scene-02-1.jpg"
+    },
+    {
+      "image_query": "github code review screen",
+      "color": "#0b1220",
+      "duration": 15.0,
+      "text": "Tip 2: दूसरों का कोड पढ़ें",
+      "transform": {
+        "rotate_images": false,
+        "text_position": "lower_third",
+        "text_size": 64,
+        "fade_in": 0.4,
+        "fade_out": 0.4,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        }
+      },
+      "image": "assets/backgrounds/software-engineer-tips/scene-03-1.png"
+    },
+    {
+      "image_query": "team collaboration developers",
+      "color": "#111827",
+      "duration": 15.0,
+      "text": "Tip 3: फ़ीडबैक साझा करें",
+      "transform": {
+        "rotate_images": false,
+        "text_position": "lower_third",
+        "text_size": 64,
+        "fade_in": 0.4,
+        "fade_out": 0.4,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        }
+      },
+      "image": "assets/backgrounds/software-engineer-tips/scene-04-1.jpg"
+    },
+    {
+      "image_query": "sunrise motivation mountain",
+      "color": "#0f172a",
+      "duration": 15.0,
+      "text": "रोज़ थोड़ा-थोड़ा आगे बढ़ें",
+      "transform": {
+        "rotate_images": false,
+        "text_position": "center",
+        "text_size": 68,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12
+        },
+        "fade_in": 0.4,
+        "fade_out": 0.4,
+        "blur_background": true
+      },
+      "image": "assets/backgrounds/software-engineer-tips/scene-05-1.jpg"
+    },
+    {
+      "image_query": "subscribe like follow social media",
+      "color": "#111827",
+      "duration": 10.0,
+      "text": "लाइक करें और फ़ॉलो करें!",
+      "transform": {
+        "rotate_images": false,
+        "text_position": "center",
+        "text_size": 72,
+        "fade_in": 0.4,
+        "fade_out": 0.4,
+        "blur_background": true,
+        "ken_burns": {
+          "enabled": true,
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x": 0.5,
+          "pan_y": 0.5
+        }
+      },
+      "image": "assets/backgrounds/software-engineer-tips/scene-06-1.jpg"
+    }
+  ],
+  "voice_text": "क्या आप एक बेहतरीन software engineer बनना चाहते हैं? यह reel आपके लिए है। पहली tip: रोज़ कोड लिखिए। रोज़ एक छोटा project बनाइए, चाहे वह कितना ही छोटा क्यों न हो। अभ्यास से ही स्किल्स मज़बूत होती हैं। दूसरी tip: दूसरों का कोड पढ़िए। GitHub पर लोकप्रिय प्रोजेक्ट्स देखिए और समझिए कि बड़े इंजीनियर कैसे सोचते हैं। तीसरी tip: अपने काम को दूसरों के साथ साझा कीजिए। लोगों से फ़ीडबैक लीजिए और खुद को बेहतर बनाते रहिए। याद रखिए, महान इंजीनियर एक दिन में नहीं बनते। रोज़ थोड़ा-थोड़ा करके आगे बढ़ते रहिए। अगर यह reel पसंद आया हो तो लाइक कीजिए और ऐसे ही टिप्स के लिए फ़ॉलो कीजिए।",
+  "output": "output/reels/reel-001.mp4",
+  "transitions": [
+    {
+      "type": "fade",
+      "duration": 0.5
+    },
+    {
+      "type": "fade",
+      "duration": 0.5
+    },
+    {
+      "type": "slideup",
+      "duration": 0.5
+    },
+    {
+      "type": "fade",
+      "duration": 0.5
+    },
+    {
+      "type": "fade",
+      "duration": 0.5
+    }
+  ]
+}

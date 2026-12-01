@@ -1,0 +1,52 @@
+id: edge_cosmo_first_momentum_breakout_001_v1
+name: Momentum breakout continuation in Cosmo First (COSMOFIRST.NS)
+description: Cosmo First (COSMOFIRST.NS) is exhibiting multi-month trend structure
+  consistent with a momentum regime, so a breakout continuation would support a trend-following
+  long entry.
+universe:
+  type: us_equities
+  index: sp500
+  filters:
+  - avg_volume > 500_000
+  - price > 10
+signals:
+  entry:
+    type: gap_up_continuation
+    conditions:
+    - gap_up_detected
+    - vwap_hold_in_first_30m
+    - breakout_above_gap_day_high
+    trend_filter:
+    - price > sma_200
+    - price > sma_50
+    - sma_50 > sma_200
+  exit:
+    stop_loss: 7% below entry
+    trailing_stop: below 21-day EMA or 10-day low
+    take_profit: risk_reward_3x
+    stop_loss_pct: 0.07
+    take_profit_rr: 3.0
+    breakeven_at_rr: 1.0
+risk:
+  position_sizing: fixed_risk
+  risk_per_trade: 0.01
+  max_positions: 5
+  max_sector_exposure: 0.3
+  sector_group_by: sector
+cost_model:
+  commission_per_share: 0.0
+  slippage_bps: 5
+validation:
+  method: full_sample
+  oos_ratio: null
+promotion_gates:
+  min_trades: 200
+  max_drawdown: 0.15
+  sharpe: 1.0
+  profit_factor: 1.2
+gap_up_detection:
+  min_gap_pct: 0.06
+  volume_ratio: 2.0
+  avg_volume_window: 50
+  max_entry_days: 5
+  max_stop_pct: 0.1
